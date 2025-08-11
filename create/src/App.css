@@ -1,0 +1,164 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.2s ease;
+}
+
+body, html, #root {
+  height: 100%;
+  background-color: #f3f4f6;
+}
+
+/* ===== Main Container ===== */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ===== Navbar ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav ul li {
+  cursor: pointer;
+  color: #374151;
+}
+
+nav ul li:hover {
+  color: #3b82f6;
+}
+
+/* ===== Layout: Sidebar + Main + RightPanel ===== */
+.layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  height: calc(100vh - 60px); /* adjust for navbar height */
+}
+
+/* Sidebar (Left) */
+.sidebar {
+  background-color: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+  width: 240px;
+  min-width: 240px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+/* Center Panel */
+.main-panel {
+  flex: 1;
+  background: white;
+  margin: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  padding: 24px;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+/* Right Panel */
+.rightpanel {
+  background: white;
+  border-left: 1px solid #e5e7eb;
+  width: 280px;
+  min-width: 280px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+/* Quick Action Cards */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.quick-actions div {
+  padding: 24px;
+  color: white;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.quick-actions div:hover {
+  opacity: 0.9;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+/* ===== Bottom Toolbar ===== */
+.bottom-toolbar {
+  height: 50px;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+}
+
+.bottom-toolbar .toolbar-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bottom-toolbar button {
+  background: white;
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-toolbar button:hover {
+  background: #f3f4f6;
+}
+
+.zoom-text {
+  font-weight: 600;
+  color: #374151;
+}
